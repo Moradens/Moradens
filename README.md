@@ -1,4 +1,4 @@
-<a href="https://denis.moravcovi.eu/"><img src="./denis.png" width="100%" alt="Denis Moravec · Web developer and founder of VOZEX · Prague, Czechia"></a>
+<a href="https://denis.moravcovi.eu/"><img src="./profile.svg" width="100%" alt="Denis Moravec · Web developer and founder of VOZEX · Prague, Czechia"></a>
 
 <p align="center">
   <a href="https://denis.moravcovi.eu/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
@@ -22,8 +22,8 @@ I’m **Denis**, a web developer based in Prague. I study software development a
 
 ## Tools I use
 
-**Development** &nbsp; TypeScript · JavaScript · React · Next.js · HTML · CSS<br>
-**Design & delivery** &nbsp; Figma · Git · Vercel
+**Development** &nbsp; `TypeScript` `JavaScript` `React` `Next.js` `HTML` `CSS`<br>
+**Design & delivery** &nbsp; `Figma` `Git` `Vercel`
 
 ## Beyond the editor
 

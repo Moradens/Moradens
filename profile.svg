@@ -1,17 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
-  <title>Denis Moravec — Web developer in Prague</title>
+  <title>Denis Moravec — Web developer and founder of VOZEX</title>
   <defs>
-    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#d2cbc3"/></pattern>
-    <linearGradient id="warm" x2="0.85" y2="0.6"><stop stop-color="#ff864b"/><stop offset="1" stop-color="#b92b09"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#383737" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="warm" x2=".95" y2=".6">
+      <stop stop-color="#ff965f"/><stop offset=".5" stop-color="#ff521d"/><stop offset="1" stop-color="#862304"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="#151516"/><stop offset=".4" stop-color="#151516" stop-opacity=".92"/><stop offset="1" stop-color="#151516" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ff521d" stop-opacity=".19"/><stop offset="1" stop-color="#ff521d" stop-opacity="0"/></radialGradient>
+    <style>
+      @media (prefers-reduced-motion:no-preference) {
+        #sculpture { transform-origin:975px 180px; animation:drift 9s ease-in-out infinite alternate }
+        @keyframes drift { from { transform:rotate(-5deg) } to { transform:rotate(12deg) } }
+        #cursor { animation:blink 1.3s steps(2) infinite }
+        @keyframes blink { 50% {opacity:.15} }
+      }
+    </style>
   </defs>
-  <rect width="1200" height="360" rx="26" fill="#faf9f6"/>
-  <rect x="724" y="24" width="440" height="308" fill="url(#grid)"/>
+  <rect width="1200" height="360" rx="22" fill="#151516"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#fade)"/>
+  <circle cx="975" cy="180" r="220" fill="url(#glow)"/>
   <g font-family="Helvetica Neue,Arial,sans-serif">
-    <text x="60" y="89" font-size="24" letter-spacing="3" font-family="monospace" fill="#aa3617">PRAGUE / CZECHIA</text>
-    <text x="54" y="198" font-size="94" font-weight="700" letter-spacing="-5" fill="#191613">Denis Moravec<tspan fill="#ef501f">.</tspan></text>
-    <text x="59" y="274" font-size="40" letter-spacing="-1.5" fill="#b73812">Web developer</text>
+    <text x="54" y="77" font-family="monospace" font-size="23" fill="#ff8453">&gt; ~/moradens<tspan id="cursor">_</tspan></text>
+    <text x="50" y="190" font-size="90" font-weight="700" letter-spacing="-4" fill="#faf9f6">Denis Moravec<tspan fill="#ff602a">.</tspan></text>
+    <text x="55" y="251" font-size="34" fill="#e1dfdc" letter-spacing="-1">Web developer &amp; founder of VOZEX</text>
+    <text x="56" y="310" font-size="20" font-family="monospace" fill="#ff936a">denis.moravcovi.eu</text>
   </g>
-  <g transform="translate(944 167) rotate(-14)" stroke="#ffb881" stroke-width=".8" fill="url(#warm)">
+  <path d="M780 52v-14h14m363 14v-14h-14M780 308v14h14m363-14v14h-14" stroke="#9e9c97" stroke-width="2" fill="none"/>
+  <g id="sculpture">
+  <g transform="translate(975 171) rotate(-14)" stroke="#ffb181" stroke-width=".8" fill="url(#warm)">
     <ellipse transform="translate(-38.00 76.00) rotate(165.96)" rx="0.65" ry="29"/>
     <ellipse transform="translate(-46.82 -70.91) rotate(-74.04)" rx="0.65" ry="29"/>
     <ellipse transform="translate(84.82 -5.09) rotate(45.96)" rx="0.65" ry="29"/>
@@ -120,5 +141,6 @@
     <ellipse transform="translate(-84.82 -5.09) rotate(-45.96)" rx="0.65" ry="29"/>
     <ellipse transform="translate(38.00 76.00) rotate(-165.96)" rx="0.65" ry="29"/>
     <ellipse transform="translate(46.82 -70.91) rotate(74.04)" rx="0.65" ry="29"/>
+  </g>
   </g>
 </svg>
