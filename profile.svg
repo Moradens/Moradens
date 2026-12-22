@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <title>Denis Moravec — Web developer in Prague</title>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#d2cbc3"/></pattern>
+    <linearGradient id="warm" x2="0.85" y2="0.6"><stop stop-color="#ff864b"/><stop offset="1" stop-color="#b92b09"/></linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="26" fill="#faf9f6"/>
+  <rect x="724" y="24" width="440" height="308" fill="url(#grid)"/>
+  <g font-family="Helvetica Neue,Arial,sans-serif">
+    <text x="60" y="89" font-size="24" letter-spacing="3" font-family="monospace" fill="#aa3617">PRAGUE / CZECHIA</text>
+    <text x="54" y="198" font-size="94" font-weight="700" letter-spacing="-5" fill="#191613">Denis Moravec<tspan fill="#ef501f">.</tspan></text>
+    <text x="59" y="274" font-size="40" letter-spacing="-1.5" fill="#b73812">Web developer</text>
+  </g>
+  <g transform="translate(944 167) rotate(-14)" stroke="#ffb881" stroke-width=".8" fill="url(#warm)">
+    <ellipse transform="translate(-38.00 76.00) rotate(165.96)" rx="0.65" ry="29"/>
+    <ellipse transform="translate(-46.82 -70.91) rotate(-74.04)" rx="0.65" ry="29"/>
+    <ellipse transform="translate(84.82 -5.09) rotate(45.96)" rx="0.65" ry="29"/>
+    <ellipse transform="translate(-46.76 77.70) rotate(172.23)" rx="4.97" ry="29"/>
+    <ellipse transform="translate(-43.91 -79.34) rotate(-67.77)" rx="4.97" ry="29"/>
+    <ellipse transform="translate(90.67 1.65) rotate(52.23)" rx="4.97" ry="29"/>
+    <ellipse transform="translate(-48.90 -61.85) rotate(-79.94)" rx="4.59" ry="29"/>
+    <ellipse transform="translate(78.02 -11.43) rotate(40.06)" rx="4.59" ry="29"/>
+    <ellipse transform="translate(-29.11 73.28) rotate(160.06)" rx="4.59" ry="29"/>
+    <ellipse transform="translate(-20.22 69.54) rotate(154.46)" rx="8.46" ry="29"/>
+    <ellipse transform="translate(-50.12 -52.28) rotate(-85.54)" rx="8.46" ry="29"/>
+    <ellipse transform="translate(95.50 8.68) rotate(58.93)" rx="9.79" ry="29"/>
+    <ellipse transform="translate(70.33 -17.26) rotate(34.46)" rx="8.46" ry="29"/>
+    <ellipse transform="translate(-55.27 78.36) rotate(178.93)" rx="9.79" ry="29"/>
+    <ellipse transform="translate(-40.23 -87.05) rotate(-61.07)" rx="9.79" ry="29"/>
+    <ellipse transform="translate(-35.86 -93.93) rotate(-53.90)" rx="13.96" ry="29"/>
+    <ellipse transform="translate(-50.42 -42.31) rotate(-90.89)" rx="11.50" ry="29"/>
+    <ellipse transform="translate(-11.43 64.82) rotate(149.11)" rx="11.50" ry="29"/>
+    <ellipse transform="translate(99.27 15.91) rotate(66.10)" rx="13.96" ry="29"/>
+    <ellipse transform="translate(61.85 -22.51) rotate(29.11)" rx="11.50" ry="29"/>
+    <ellipse transform="translate(-63.42 78.02) rotate(-173.90)" rx="13.96" ry="29"/>
+    <ellipse transform="translate(-30.86 -99.90) rotate(-46.19)" rx="17.24" ry="29"/>
+    <ellipse transform="translate(101.95 23.22) rotate(73.81)" rx="17.24" ry="29"/>
+    <ellipse transform="translate(52.66 -27.09) rotate(23.96)" rx="13.80" ry="29"/>
+    <ellipse transform="translate(-71.08 76.68) rotate(-166.19)" rx="17.24" ry="29"/>
+    <ellipse transform="translate(-49.79 -32.06) rotate(-96.04)" rx="13.80" ry="29"/>
+    <ellipse transform="translate(-2.87 59.15) rotate(143.96)" rx="13.80" ry="29"/>
+    <ellipse transform="translate(103.51 30.50) rotate(82.09)" rx="19.63" ry="29"/>
+    <ellipse transform="translate(42.87 -30.94) rotate(18.99)" rx="15.47" ry="29"/>
+    <ellipse transform="translate(-78.17 74.40) rotate(-157.91)" rx="19.63" ry="29"/>
+    <ellipse transform="translate(-25.35 -104.89) rotate(-37.91)" rx="19.63" ry="29"/>
+    <ellipse transform="translate(-48.23 -21.66) rotate(-101.01)" rx="15.47" ry="29"/>
+    <ellipse transform="translate(5.36 52.60) rotate(138.99)" rx="15.47" ry="29"/>
+    <ellipse transform="translate(-84.56 71.22) rotate(-149.06)" rx="21.28" ry="29"/>
+    <ellipse transform="translate(-19.39 -108.84) rotate(-29.06)" rx="21.28" ry="29"/>
+    <ellipse transform="translate(103.96 37.62) rotate(90.94)" rx="21.28" ry="29"/>
+    <ellipse transform="translate(-45.74 -11.23) rotate(-105.87)" rx="16.65" ry="29"/>
+    <ellipse transform="translate(32.59 -33.99) rotate(14.13)" rx="16.65" ry="29"/>
+    <ellipse transform="translate(13.14 45.22) rotate(134.13)" rx="16.65" ry="29"/>
+    <ellipse transform="translate(-90.17 67.21) rotate(-139.71)" rx="22.34" ry="29"/>
+    <ellipse transform="translate(103.29 44.49) rotate(100.29)" rx="22.34" ry="29"/>
+    <ellipse transform="translate(-13.12 -111.69) rotate(-19.71)" rx="22.34" ry="29"/>
+    <ellipse transform="translate(21.94 -36.21) rotate(9.37)" rx="17.42" ry="29"/>
+    <ellipse transform="translate(-42.33 -0.89) rotate(-110.63)" rx="17.42" ry="29"/>
+    <ellipse transform="translate(20.39 37.10) rotate(129.37)" rx="17.42" ry="29"/>
+    <ellipse transform="translate(-94.92 62.44) rotate(-129.96)" rx="22.93" ry="29"/>
+    <ellipse transform="translate(-6.61 -113.42) rotate(-9.96)" rx="22.93" ry="29"/>
+    <ellipse transform="translate(11.03 -37.55) rotate(4.67)" rx="17.86" ry="29"/>
+    <ellipse transform="translate(101.53 50.98) rotate(110.04)" rx="22.93" ry="29"/>
+    <ellipse transform="translate(-38.04 9.22) rotate(-115.33)" rx="17.86" ry="29"/>
+    <ellipse transform="translate(27.00 28.33) rotate(124.67)" rx="17.86" ry="29"/>
+    <ellipse transform="translate(-98.73 57.00) rotate(-120.00)" rx="23.12" ry="29"/>
+    <ellipse transform="translate(-0.00 -114.00) rotate(-0.00)" rx="23.12" ry="29"/>
+    <ellipse transform="translate(98.73 57.00) rotate(120.00)" rx="23.12" ry="29"/>
+    <ellipse transform="translate(0.00 -38.00) rotate(0.00)" rx="18.01" ry="29"/>
+    <ellipse transform="translate(-32.91 19.00) rotate(-120.00)" rx="18.01" ry="29"/>
+    <ellipse transform="translate(32.91 19.00) rotate(120.00)" rx="18.01" ry="29"/>
+    <ellipse transform="translate(-101.53 50.98) rotate(-110.04)" rx="22.93" ry="29"/>
+    <ellipse transform="translate(6.61 -113.42) rotate(9.96)" rx="22.93" ry="29"/>
+    <ellipse transform="translate(94.92 62.44) rotate(129.96)" rx="22.93" ry="29"/>
+    <ellipse transform="translate(-27.00 28.33) rotate(-124.67)" rx="17.86" ry="29"/>
+    <ellipse transform="translate(38.04 9.22) rotate(115.33)" rx="17.86" ry="29"/>
+    <ellipse transform="translate(-11.03 -37.55) rotate(-4.67)" rx="17.86" ry="29"/>
+    <ellipse transform="translate(-103.29 44.49) rotate(-100.29)" rx="22.34" ry="29"/>
+    <ellipse transform="translate(13.12 -111.69) rotate(19.71)" rx="22.34" ry="29"/>
+    <ellipse transform="translate(90.17 67.21) rotate(139.71)" rx="22.34" ry="29"/>
+    <ellipse transform="translate(-20.39 37.10) rotate(-129.37)" rx="17.42" ry="29"/>
+    <ellipse transform="translate(42.33 -0.89) rotate(110.63)" rx="17.42" ry="29"/>
+    <ellipse transform="translate(-21.94 -36.21) rotate(-9.37)" rx="17.42" ry="29"/>
+    <ellipse transform="translate(-103.96 37.62) rotate(-90.94)" rx="21.28" ry="29"/>
+    <ellipse transform="translate(19.39 -108.84) rotate(29.06)" rx="21.28" ry="29"/>
+    <ellipse transform="translate(-13.14 45.22) rotate(-134.13)" rx="16.65" ry="29"/>
+    <ellipse transform="translate(45.74 -11.23) rotate(105.87)" rx="16.65" ry="29"/>
+    <ellipse transform="translate(-32.59 -33.99) rotate(-14.13)" rx="16.65" ry="29"/>
+    <ellipse transform="translate(84.56 71.22) rotate(149.06)" rx="21.28" ry="29"/>
+    <ellipse transform="translate(25.35 -104.89) rotate(37.91)" rx="19.63" ry="29"/>
+    <ellipse transform="translate(48.23 -21.66) rotate(101.01)" rx="15.47" ry="29"/>
+    <ellipse transform="translate(-42.87 -30.94) rotate(-18.99)" rx="15.47" ry="29"/>
+    <ellipse transform="translate(78.17 74.40) rotate(157.91)" rx="19.63" ry="29"/>
+    <ellipse transform="translate(-5.36 52.60) rotate(-138.99)" rx="15.47" ry="29"/>
+    <ellipse transform="translate(-103.51 30.50) rotate(-82.09)" rx="19.63" ry="29"/>
+    <ellipse transform="translate(30.86 -99.90) rotate(46.19)" rx="17.24" ry="29"/>
+    <ellipse transform="translate(71.08 76.68) rotate(166.19)" rx="17.24" ry="29"/>
+    <ellipse transform="translate(2.87 59.15) rotate(-143.96)" rx="13.80" ry="29"/>
+    <ellipse transform="translate(49.79 -32.06) rotate(96.04)" rx="13.80" ry="29"/>
+    <ellipse transform="translate(-101.95 23.22) rotate(-73.81)" rx="17.24" ry="29"/>
+    <ellipse transform="translate(-52.66 -27.09) rotate(-23.96)" rx="13.80" ry="29"/>
+    <ellipse transform="translate(-99.27 15.91) rotate(-66.10)" rx="13.96" ry="29"/>
+    <ellipse transform="translate(35.86 -93.93) rotate(53.90)" rx="13.96" ry="29"/>
+    <ellipse transform="translate(50.42 -42.31) rotate(90.89)" rx="11.50" ry="29"/>
+    <ellipse transform="translate(63.42 78.02) rotate(173.90)" rx="13.96" ry="29"/>
+    <ellipse transform="translate(11.43 64.82) rotate(-149.11)" rx="11.50" ry="29"/>
+    <ellipse transform="translate(-61.85 -22.51) rotate(-29.11)" rx="11.50" ry="29"/>
+    <ellipse transform="translate(-95.50 8.68) rotate(-58.93)" rx="9.79" ry="29"/>
+    <ellipse transform="translate(-70.33 -17.26) rotate(-34.46)" rx="8.46" ry="29"/>
+    <ellipse transform="translate(40.23 -87.05) rotate(61.07)" rx="9.79" ry="29"/>
+    <ellipse transform="translate(55.27 78.36) rotate(-178.93)" rx="9.79" ry="29"/>
+    <ellipse transform="translate(20.22 69.54) rotate(-154.46)" rx="8.46" ry="29"/>
+    <ellipse transform="translate(50.12 -52.28) rotate(85.54)" rx="8.46" ry="29"/>
+    <ellipse transform="translate(-90.67 1.65) rotate(-52.23)" rx="4.97" ry="29"/>
+    <ellipse transform="translate(-78.02 -11.43) rotate(-40.06)" rx="4.59" ry="29"/>
+    <ellipse transform="translate(43.91 -79.34) rotate(67.77)" rx="4.97" ry="29"/>
+    <ellipse transform="translate(46.76 77.70) rotate(-172.23)" rx="4.97" ry="29"/>
+    <ellipse transform="translate(29.11 73.28) rotate(-160.06)" rx="4.59" ry="29"/>
+    <ellipse transform="translate(48.90 -61.85) rotate(79.94)" rx="4.59" ry="29"/>
+    <ellipse transform="translate(-84.82 -5.09) rotate(-45.96)" rx="0.65" ry="29"/>
+    <ellipse transform="translate(38.00 76.00) rotate(-165.96)" rx="0.65" ry="29"/>
+    <ellipse transform="translate(46.82 -70.91) rotate(74.04)" rx="0.65" ry="29"/>
+  </g>
+</svg>
