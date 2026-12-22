@@ -1,22 +1,30 @@
-[![Denis Moravec — Web developer in Prague, Czechia](./profile.svg)](https://denis.moravcovi.eu/)
+<a href="https://denis.moravcovi.eu/"><img src="./denis.png" width="100%" alt="Denis Moravec · Web developer and founder of VOZEX · Prague, Czechia"></a>
 
-[**Portfolio ↗**](https://denis.moravcovi.eu/) · [LinkedIn ↗](https://www.linkedin.com/in/denis-moravec-a6b72424b/) · [Email](mailto:denis.moravec@email.cz)
+<p align="center">
+  <a href="https://denis.moravcovi.eu/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://denis.moravcovi.eu/o-mne">About me</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/denis-moravec-a6b72424b/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:denis.moravec@email.cz">Email</a>
+</p>
 
-I study software development at **Unicorn University** in Prague. I build and maintain websites, from the first layouts in Figma to front-end development and technical SEO.
+I’m **Denis**, a web developer based in Prague. I study software development at **Unicorn University** and build websites from the first Figma sketch through launch, maintenance and technical SEO.
 
-## What I’m building
+## Selected projects
 
-**[VOZEX](https://denis.moravcovi.eu/projekty/vozex) · Founder and developer**
+<p align="center">
+  <a href="https://denis.moravcovi.eu/projekty/vozex"><img src="./vozex.png" width="48%" alt="VOZEX · Software for driving schools"></a>&nbsp;
+  <a href="https://denis.moravcovi.eu/projekty/zit-bezlepkove"><img src="./zit-bezlepkove.png" width="48%" alt="Žít bezlepkově · Gluten-free recipes, places and products"></a>
+</p>
 
-I’m building a web app for driving schools. Instructors can plan lessons and keep track of students, while learners have a place to study between drives.
+**[VOZEX](https://vozexapp.vercel.app/)** · I founded VOZEX to bring lesson scheduling, student records and study materials together. I’m building the app for both driving instructors and learners.
 
-**[Žít bezlepkově](https://www.zitbezlepkove.cz/) · Web development and SEO**
-
-I built this site around three everyday questions. What can I cook? Where can I eat out? What’s in this product? I develop the recipe collection, restaurant map and food scanner, and manage the site’s content.
+**[Žít bezlepkově](https://www.zitbezlepkove.cz/)** · I develop and maintain a Czech guide to gluten-free living. It combines recipes for cooking at home, a map for eating out and a food scanner for shopping.
 
 ## Tools I use
 
-**Front end** · TypeScript, JavaScript, React, Next.js, HTML, CSS<br>
-**Design and delivery** · Figma, Git, Vercel
+**Development** &nbsp; TypeScript · JavaScript · React · Next.js · HTML · CSS<br>
+**Design & delivery** &nbsp; Figma · Git · Vercel
 
-My team also made the **Czech and Slovak top 10** in Samsung Solve for Tomorrow. We designed a power bank sharing service and presented it to Samsung representatives.
+## Beyond the editor
+
+My team designed a power bank sharing service and presented it to Samsung. We reached the **top 10 in Czechia and Slovakia** in Samsung Solve for Tomorrow.
